@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> -أكل صحي</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+
+    background:
+    radial-gradient(circle at top right, rgba(253,216,53,0.25), transparent 60%),
+    radial-gradient(circle at bottom left, rgba(102,187,106,0.25), transparent 60%),
+    linear-gradient(135deg, #fffde7, #e8f5e9, #f1f8e9);
+}
+
+header {
+    background: linear-gradient(90deg, #fdd835, #66bb6a);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 34px;
+}
+
+.intro {
+    padding: 25px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.box {
+    background: rgba(255,255,255,0.9);
+    margin: 15px auto;
+    padding: 20px;
+    max-width: 800px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    backdrop-filter: blur(5px);
+}
+
+.box h2 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.instagram-btn {
+    display: inline-block;
+    background: #e1306c;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.instagram-btn:hover {
+    transform: scale(1.05);
+}
+
+/* ===== الكروت ===== */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.10);
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 18px rgba(102, 187, 106, 0.35),
+                0 12px 22px rgba(0,0,0,0.12);
+}
+
+.card img {
+    width: 100%;
+    transition: 0.3s;
+}
+
+.card img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.05);
+}
+
+.card h3 {
+    padding: 12px;
+    text-align: center;
+    color: #333;
+}
+
+@media(max-width:600px){
+    header h1 {
+        font-size: 26px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>اساسيات الاكل الصحي</h1>
+</header>
+
+<div class="intro">
+
+    <div class="box">
+        <h2>💡  الطبخ الصحي</h2>
+        <p>
+          يهدف هذا المشروع إلى تشجيع الأكل الصحي من خلال تقديم وصفات سهلة ولذيذة يمكن تحضيرها في المنزل يومياً.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>🥗 لماذا اخترنا الأكل الصحي؟</h2>
+        <p>
+            لأن الأكل الصحي يساعد على تقوية الجسم وزيادة النشاط وتقليل الأمراض.
+        </p>
+    </div>
+
+    <a href="https://www.instagram.com/ms.hungry.mood" target="_blank" class="instagram-btn">
+        تابعنا على انستغرام
+    </a>
+
+</div>
+
+<!-- 🔥 كل الكروت داخل نفس الحاوية -->
+<div class="cards">
+   <div class="card" onclick="location.href='recipe7.html'">
+    <img src="c:\Users\aahme\OneDrive\Desktop\html\lahana.jfif">
+    <h3>🟣🥗 سلطة بنفسجية
+   </h3>
+</div>
+
+<div class="card" onclick="location.href='recipe6.html'">
+    <img src="c:\Users\aahme\OneDrive\Desktop\html\kada2.jfif">
+    <h3>🍖 كبدة بقر صحية</h3>
+</div>
+
+    <div class="card" onclick="location.href='recipe1.html'">
+        <img src="c:\Users\aahme\OneDrive\Desktop\html\dgag.jfif">
+        <h3>🥔🍗 بطاطا مهروسة مع الدجاج</h3>
+    </div>
+
+
+<div class="card" onclick="location.href='recipe8.html'">
+    <img src="c:\Users\aahme\OneDrive\Desktop\html\tman1.jfif">
+    <h3>🍚 تمن باقلاء ودجاج
+   </h3>
+</div>
+
+<div class="card" onclick="location.href='schedule.html'">
+        <img src="c:\Users\aahme\OneDrive\Desktop\html\shaorma.jfif">
+        <h3> 🌯 شاورما صحية
+</h3>
+    </div>
+    <div class="card" onclick="location.href='recipe2.html'">
+        <img src="c:\Users\aahme\OneDrive\Desktop\html\kakeee.jfif">
+        <h3>🍰 كيكة الطبقات بالكلاص
+  </h3>
+    </div>
+
+
+    <div class="card" onclick="location.href='recipe4.html'">
+        <img src="c:\Users\aahme\OneDrive\Desktop\html\podeng.jfif">
+        <h3>🍫 بودينغ الشوفان
+  </h3>
+    </div>
+
+    <div class="card" onclick="location.href='recipe5.html'">
+        <img src="c:\Users\aahme\OneDrive\Desktop\html\kekmo3.jfif">
+        <h3>🍌🍫 كيكة الموز الجبارة
+  </h3>
+    </div>
+
+    
+ >
+
+
+
+</div>
+
+</body>
+</html>
