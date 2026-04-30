@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>وصفة بطاطا بالدجاج</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Cairo',sans-serif;
+    background:linear-gradient(135deg,#fffde7,#e8f5e9,#f1f8e9);
+    color:#333;
+}
+
+header{
+    background:linear-gradient(90deg,#fdd835,#66bb6a);
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:28px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.container{
+    padding:20px;
+    max-width:900px;
+    margin:auto;
+}
+
+h2{
+    color:#2e7d32;
+    font-size:26px;
+    margin-top:25px;
+}
+
+p, li{
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* الصور */
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:10px;
+}
+
+.steps img{
+    width:100%;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.steps img:hover{
+    transform:scale(1.05);
+}
+
+/* المكونات */
+ul{
+    background:#fff;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.08);
+}
+
+/* زر الرجوع */
+.back{
+    display:inline-block;
+    margin-top:20px;
+    background:#66bb6a;
+    color:white;
+    padding:10px 20px;
+    border-radius:20px;
+    text-decoration:none;
+}
+
+/* التايمر */
+.timer-box{
+    position:relative;
+    width:160px;
+    margin:auto;
+}
+
+#time{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    font-size:22px;
+    font-weight:bold;
+    color:#2e7d32;
+}
+
+button{
+    display:block;
+    margin:20px auto;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#66bb6a;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* 🔗 زر إنستغرام النهائي */
+.insta-btn{
+    text-align:center;
+    margin-top:40px;
+}
+
+.insta-btn a{
+    display:inline-block;
+    background:linear-gradient(90deg,#fdd835,#66bb6a);
+    color:white;
+    padding:14px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.insta-btn a:hover{
+    transform:scale(1.08);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+🥔🍗 وصفة بطاطا مهروسة مع الدجاج
+</header>
+
+<div class="container">
+
+<!-- 📸 الصور -->
+<h2>📸 صور الطبخة</h2>
+<div class="steps">
+    <img src="C:\Users\aahme\OneDrive\Desktop\html\shorm.jpg">
+    <img src="c:\Users\aahme\OneDrive\Desktop\html\3.jfif">
+    <img src="c:\Users\aahme\OneDrive\Desktop\html\2.jfif">
+</div>
+
+<!-- 🥔 المكونات -->
+<h2>🥔 المكونات</h2>
+<ul>
+<li>بطاطا مسلوقة</li>
+<li>ملح</li>
+<li>ملعقة كبيرة زبدة</li>
+<li>رشة جبن موزريلا</li>
+<li>ربع كوب حليب أو أقل</li>
+</ul>
+
+<h3>🍗 مكونات الدجاج:</h3>
+<ul>
+<li>شرائح صدر دجاج رفيعة</li>
+<li>عصير ليمون</li>
+<li>شطة</li>
+<li>ملعقة صغيرة عسل</li>
+<li>ملعقة صغيرة دبس رمان</li>
+<li>ملعقة كبيرة زيت</li>
+<li>فلفل أحمر مطحون</li>
+</ul>
+
+<h3>🌿 إضافات:</h3>
+<ul>
+<li>بازلاء مسلوقة</li>
+</ul>
+
+<!-- 👨‍🍳 الطريقة -->
+<h2>👨‍🍳 طريقة العمل</h2>
+<p>
+نقوم بهرس البطاطا مع الحليب والزبدة والملح.<br>
+نطبخ الدجاج بالتتبيلة.<br>
+نضيف البازلاء مع البطاطا.<br>
+ونقدم الطبق بشكل جميل.
+</p>
+
+<!-- ⏱ التايمر -->
+<h2>⏱ وقت الطبخ</h2>
+
+<div class="timer-box">
+<svg width="160" height="160">
+<circle cx="80" cy="80" r="70" stroke="#ddd" stroke-width="10" fill="none"></circle>
+<circle id="progress" cx="80" cy="80" r="70"
+stroke="#66bb6a" stroke-width="10"
+fill="none"
+stroke-dasharray="440"
+stroke-dashoffset="440"
+stroke-linecap="round"></circle>
+</svg>
+
+<div id="time">30:00</div>
+</div>
+
+<button onclick="startTimer()">ابدأ الطبخ</button>
+
+<!-- 🔗 زر إنستغرام فقط -->
+<div class="insta-btn">
+    <a href="https://www.instagram.com/reel/DTdb1nRDQxn/?igsh=MTB5bWJzbDRuZXFlNQ==" target="_blank">
+        📲 مشاهدة الوصفة على الإنستغرام
+    </a>
+</div>
+
+<a href="index.html" class="back">⬅ الرجوع للرئيسية</a>
+
+</div>
+
+<audio id="alarm">
+<source src="https://www.soundjay.com/button/beep-07.mp3">
+</audio>
+
+<script>
+function startTimer(){
+let total = 30*60;
+let time = total;
+
+let circle = document.getElementById("progress");
+let alarm = document.getElementById("alarm");
+
+let interval = setInterval(()=>{
+
+let min = Math.floor(time/60);
+let sec = time%60;
+
+document.getElementById("time").innerHTML =
+String(min).padStart(2,'0')+":"+String(sec).padStart(2,'0');
+
+let offset = 440 - (440*time/total);
+circle.style.strokeDashoffset = offset;
+
+time--;
+
+if(time<0){
+clearInterval(interval);
+document.getElementById("time").innerHTML="انتهى ⏰";
+alarm.play();
+}
+
+},1000);
+}
+</script>
+
+</body>
+</html>
